@@ -1,6 +1,6 @@
 {
-  "name": "Pixel Arena",
-  "short_name": "Pixel Arena",
+  "name": "Realm of the West",
+  "short_name": "Realm West",
   "description": "A top-down pixel-art role-playing game: a border village, a fallen kingdom, and a king who let the fire in.",
   "start_url": "./index.html",
   "scope": "./",
